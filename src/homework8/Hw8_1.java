@@ -1,4 +1,4 @@
-package homework8.hw8_1;
+package homework8;
 
 public class Hw8_1 extends MethodMain {
 
@@ -6,9 +6,9 @@ public class Hw8_1 extends MethodMain {
     Задача 1: Ввести 3 строки с консоли, найти самую короткую и самую длинную строки. Вывести найденные строки и их длину.
      */
     public static void main(String[] args) {
-        String s1 = addString("Введите первую строку: ");
-        String s2 = addString("Введите вторую строку: ");
-        String s3 = addString("Введите третью строку: ");
+        String s1 = input("Введите первую строку: ");
+        String s2 = input("Введите вторую строку: ");
+        String s3 = input("Введите третью строку: ");
 
         String[] arr = {s1, s2, s3};
         String max = arr[0];
